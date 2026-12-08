@@ -1,3 +1,5 @@
+built with the use of AI!! (claude)
+
 This tool is a way to use telegram on windows phone using a tool built with python
 requirements:
 - a linux machine (idk if a VM works)
@@ -10,3 +12,5 @@ to start using this tool do this command on the terminal terminal
 python3 tgwp.py -h
 
 What works: messages.
+
+
