@@ -2,7 +2,7 @@ built with the use of AI!! (claude)
 
 This tool is a way to use telegram on windows phone using a tool built with python
 requirements:
-- a linux machine (idk if a VM works)
+- a linux machine or termux (idk if a VM works)
 - a windows phone (it should work on all devices but not tested)
 - the two devices on the same internet connection
 tested on:
